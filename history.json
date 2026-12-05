@@ -1,6 +1,6 @@
 {
   "repository": "aopao/pinyin-annotator",
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "points": [
     {
       "date": "2026-11-05",
@@ -116,6 +116,10 @@
     },
     {
       "date": "2026-12-04",
+      "stars": 0
+    },
+    {
+      "date": "2026-12-05",
       "stars": 0
     }
   ]
